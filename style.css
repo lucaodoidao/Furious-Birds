@@ -1,0 +1,17 @@
+/* Regras de aparência. Cada bloco diz: "para tal elemento, aplique tais estilos". */
+
+body {
+  /* Centraliza o conteúdo e dá um fundo escuro agradável ao redor do jogo. */
+  display: flex;              /* organiza os filhos de forma flexível */
+  flex-direction: column;     /* empilha de cima pra baixo (título, depois canvas) */
+  align-items: center;        /* centraliza na horizontal */
+  background-color: #2c3e50;  /* cinza-azulado escuro (#RRGGBB = código de cor) */
+  color: white;               /* cor do texto */
+  font-family: sans-serif;    /* fonte sem serifa, mais limpa */
+}
+
+canvas {
+  /* Uma borda pra enxergarmos exatamente onde a tela de desenho começa e termina. */
+  border: 2px solid #ecf0f1;
+  background-color: #87ceeb;  /* azul-céu, o fundo do nosso jogo */
+}

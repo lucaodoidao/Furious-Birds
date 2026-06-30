@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- ^ Diz ao navegador: "esta é uma página HTML moderna". Sempre a 1ª linha. -->
+
+<html lang="pt-BR">
+<!-- A tag <html> envolve TUDO. lang="pt-BR" indica o idioma da página. -->
+
+<head>
+  <!-- O <head> guarda informações que NÃO aparecem na tela:
+       título da aba, codificação de caracteres, ligação com o CSS, etc. -->
+
+  <meta charset="UTF-8" />
+  <!-- Permite acentos e caracteres especiais (ã, ç, é...) funcionarem. -->
+
+  <title>Furious Birds</title>
+  <!-- O texto que aparece na aba do navegador. -->
+
+  <link rel="stylesheet" href="style.css" />
+  <!-- Conecta esta página ao nosso arquivo de aparência (CSS). -->
+</head>
+
+<body>
+  <!-- O <body> guarda tudo o que APARECE na tela. -->
+
+  <h1>Furious Birds</h1>
+  <!-- Um título visível. <h1> = cabeçalho principal. -->
+
+  <!-- AQUI está o coração do jogo: a tela de desenho.
+       Tudo (pássaros, porcos, blocos) será desenhado dentro dela.
+       O id="jogo" é um "nome" para o JavaScript conseguir encontrá-la. -->
+  <canvas id="jogo" width="800" height="600"></canvas>
+
+  <!-- Carregamos o JavaScript no FINAL do body, de propósito:
+       assim o <canvas> acima já existe quando o código tentar usá-lo. -->
+  <script type="module" src="main.js"></script>
+</body>
+
+</html>
